@@ -1,0 +1,13 @@
+ .player-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    .badge-overlay {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+    }
+    .card-img-container {
+      position: relative;
+    }

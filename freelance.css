@@ -1,0 +1,19 @@
+ .pricing-card {
+      min-height: 400px; 
+    }
+    .price {
+      font-size: 2rem;
+      font-weight: bold;
+      display: flex;
+      justify-content: center; 
+      align-items: center; 
+      gap: 5px; 
+    }
+    .card-header {
+      text-align: center;
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+    .table td, .table th {
+      vertical-align: middle;
+    }

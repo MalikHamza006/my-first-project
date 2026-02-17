@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smog Alert - Lahore</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <div class="container py-5">
+
+        <!-- Top Status Bar -->
+        <header class="mb-4">
+            <!-- Change bg-danger to bg-success if AQI below 100 -->
+            <aside class="alert bg-danger text-white text-center display-5 fw-bold">
+                AQI: 420 - Hazardous (Danger)
+            </aside>
+        </header>
+
+        <!-- Middle Cards Section -->
+        <section class="row g-4 text-center">
+
+            <div class="col-md-4">
+                <article class="card shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Mask Required?</h5>
+                        <p class="card-text text-danger fw-bold">Yes 😷</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-md-4">
+                <article class="card shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">School Open?</h5>
+                        <p class="card-text text-danger fw-bold">Closed</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-md-4">
+                <article class="card shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Visibility Level</h5>
+                        <p class="card-text text-warning fw-bold">Very Low</p>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+        <!-- Health Advice Section -->
+        <section class="mt-5">
+            <article class="alert alert-warning shadow">
+                <h4 class="alert-heading">Health Advice</h4>
+                <p>
+                    Avoid outdoor activities. Wear an N95 mask if going outside.
+                    Keep windows closed. Use air purifiers if available.
+                </p>
+                <hr>
+                <p class="mb-0">
+                    Children, elderly, and asthma patients should stay indoors.
+                </p>
+            </article>
+        </section>
+
+    </div>
+
+</body>
+</html>
